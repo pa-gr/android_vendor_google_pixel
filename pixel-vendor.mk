@@ -121,6 +121,7 @@ PRODUCT_PACKAGES += \
     DeviceIntelligenceNetworkPrebuiltAstrea \
     DevicePersonalizationAiAiPrebuiltPixel2025 \
     SettingsIntelligenceGooglePrebuilt \
+    WeatherPixelPrebuilt_10006113 \
     Flipendo \
     SetupWizardPixelPrebuilt_versioned \
     SystemUIClocks-BigNum \
