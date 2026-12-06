@@ -33,6 +33,38 @@ android_app_import {
 }
 
 android_app_import {
+    name: "DeviceIntelligenceNetworkPrebuiltAstrea",
+    owner: "google",
+    apk: "proprietary/product/priv-app/DeviceIntelligenceNetworkPrebuiltAstrea/DeviceIntelligenceNetworkPrebuiltAstrea.apk",
+    overrides: [
+        "DeviceIntelligenceNetworkPrebuilt",
+    ],
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "DevicePersonalizationAiAiPrebuiltPixel2025",
+    owner: "google",
+    apk: "proprietary/product/priv-app/DevicePersonalizationAiAiPrebuiltPixel2025/DevicePersonalizationAiAiPrebuiltPixel2025.apk",
+    overrides: [
+        "DevicePersonalizationPrebuiltPixel2020",
+    ],
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
     name: "SettingsIntelligenceGooglePrebuilt",
     owner: "google",
     apk: "proprietary/product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk",
